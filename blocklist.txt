@@ -1,0 +1,5 @@
+assets.adobedtm.com
+ngfts.lge.com
+https://s.pinimg.com/ct/core.js
+https://www.redditstatic.com/ads/pixel.js
+https://assets.adobedtm.com/extensions/x/AppMeasurement.min.js
