@@ -77,3 +77,6 @@ awin1.com
 zenaps.com
 redirect.viglink.com
 clientstream.launchdarkly.com
+www.awin1.com
+vk.com/rtrg
+api.id5-sync.com
