@@ -1,6 +1,7 @@
 name: Clean and Sort Blocklist
 
 on:
+  workflow_dispatch: # Adds a manual "Run workflow" button in the Actions tab
   push:
     branches:
       - master
