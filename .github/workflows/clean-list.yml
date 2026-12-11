@@ -1,0 +1,43 @@
+name: Clean and Sort Blocklist
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - 'blocklist.txt'
+
+permissions:
+  contents: write
+
+jobs:
+  clean-and-sort:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Deduplicate and sort list
+        run: |
+          TARGET="blocklist.txt"
+          TEMP=$(mktemp)
+
+          tr -d '\r' < "$TARGET" \
+            | sed -e 's/#.*//' -e 's/^[[:space:]]*//' -e 's/[[:space:]]*$//' \
+            | grep -v '^$' \
+            | LC_ALL=C sort -u > "$TEMP"
+
+          mv "$TEMP" "$TARGET"
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@https://github.com"
+
+          if ! git diff --quiet; then
+            git add blocklist.txt
+            git commit -m "chore: deduplicate and sort blocklist [skip ci]"
+            git push
+          else
+            echo "File is already clean and sorted."
+          fi
