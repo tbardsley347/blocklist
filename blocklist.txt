@@ -72,3 +72,10 @@ widgets.pinterest.com
 www.awin1.com
 www.datadoghq-browser-agent.com
 zenaps.com
+pixel.adsafeprotected.com
+static.adsafeprotected.com
+static.adsafeprotected.com
+pubads.g.doubleclick.net/gampad/ads
+securepubads.g.doubleclick.net/gampad/ads
+https://metrics1.data.hicloud.com
+https://metrics5.data.hicloud.com 
