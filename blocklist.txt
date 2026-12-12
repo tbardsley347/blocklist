@@ -36,15 +36,15 @@ eu.i.posthog.com
 eu.posthog.com
 firebase-settings.crashlytics.com
 fwtracks.freshmarketer.com
-metrics1.data.hicloud.com
-metrics5.data.hicloud.com
 i.instagram.com
 js.sentry-cdn.com
 log-config.samsungacr.com
 lvs.truehits.in.th
 lvs2.truehits.in.th
 metrics.data.hicloud.com
+metrics1.data.hicloud.com
 metrics2.data.hicloud.com
+metrics5.data.hicloud.com
 ngfts.lge.com
 o0.ingest.sentry.io
 o1.ingest.sentry.io
