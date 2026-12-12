@@ -36,8 +36,8 @@ eu.i.posthog.com
 eu.posthog.com
 firebase-settings.crashlytics.com
 fwtracks.freshmarketer.com
-https://metrics1.data.hicloud.com
-https://metrics5.data.hicloud.com
+metrics1.data.hicloud.com
+metrics5.data.hicloud.com
 i.instagram.com
 js.sentry-cdn.com
 log-config.samsungacr.com
@@ -51,6 +51,7 @@ o1.ingest.sentry.io
 pixel.adsafeprotected.com
 privacyportal.onetrust.com
 prod.uidapi.com
+pubads.g.doubleclick.net
 pubads.g.doubleclick.net/gampad/ads
 r.lr-ingest.com
 r.lr-ingest.io
@@ -61,6 +62,7 @@ rum.browser-intake-datadoghq.com
 s.clarity.ms
 s.youtube.com
 sdk.privacy-center.org
+securepubads.g.doubleclick.net
 securepubads.g.doubleclick.net/gampad/ads
 siftscience.com
 ssl.p.jwpcdn.com
